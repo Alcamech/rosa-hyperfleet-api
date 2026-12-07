@@ -1,5 +1,40 @@
 # Changes
 
+## 0.1.24 Dec 07 2026
+
+- ROSAENG-76030: feat: add featuregate resource support Signed-off-by: marcolan018 <llan@redhat.com>
+- exposing the etcd backup KMS keys setting as a passthrough parameter
+- chore(api): bump version to api/v0.1.30
+- Update module golang.org/x/net to v0.62.0 [SECURITY]
+- feat(seaplane-operator): place each HostedCluster on an HCP slot (ROSAENG-75066)
+- ROSAENG-65207 | feat: support registry management in v2
+- ROSAENG-67498 Resolve authz grants from DynamoDB
+- feat: manage default ingress DNS and serving cert for hosted clusters
+- chore: bump to k8s 0.37 and pin released openshift/hypershift deps
+- chore(api): bump version to api/v0.1.29
+- Remove Manifest API/controller and dead k8s RBAC scaffold
+- added more testing of ECR env variables, fixed write-mode of ImageContainerSources
+- ROSAENG-67497 Add policy management
+- chore(api): bump version to api/v0.1.28
+- ROSAENG-67911 | refactor: keep namespace sharding, document why
+- chore(api): bump version to api/v0.1.27
+- Remove incorrect kubelet association from ClusterConfiguration
+- ROSAENG-67911 | feat: drop name label and rely on UID instead
+- ROSAENG-67911 | feat: include namespace+label sharding
+- chore(api): bump version to api/v0.1.26
+- feat(api): support HCP custom DNS domains
+- chore(api): bump version to api/v0.1.25
+- ROSAENG-68195 | refactor: mirror awsplatform spec to curate fields
+- ROSAENG-68185 | feat: aws tags cluster/np day2
+- ROSAENG-68185 | feat: allow day2 aws tag changes
+- chore(api): bump version to api/v0.1.24
+- ROSAENG-67495: Authorize customer label operations
+- ROSAENG-65107 | chore: Enable node drain grace period for v2
+- ROSAENG-67492: Simplify authorization
+- ROSAENG-67492: Authorize resource operations
+- Reapply "ROSAENG-67489: Remove legacy authz service"
+
+
 ## 0.1.30 Dec 02 2026
 
 - Update module golang.org/x/net to v0.62.0 [SECURITY]
